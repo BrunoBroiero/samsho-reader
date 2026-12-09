@@ -31,11 +31,11 @@
 
 需要 Steam PC 版 SAMURAI SHODOWN、Windows x64 和一個執行中的螢幕閱讀器（NVDA 或 JAWS）。虛幻引擎遊戲的 Mod 載入器 UE4SS 已隨 zip 附帶，是可在本遊戲上運作的版本。
 
-把 zip 的全部內容解壓縮到 `SamuraiShodown\Binaries\Win64`（在 Steam 中為 `steamapps\common\SamuraiShodown\SamuraiShodown\Binaries\Win64`）：`dwmapi.dll`、`ue4ss` 資料夾和這些 README。
+把 zip 的全部內容解壓縮到 `SamuraiShodown\Binaries\Win64`（在 Steam 中為 `steamapps\common\SamuraiShodown\SamuraiShodown\Binaries\Win64`）：`dwmapi.dll`、`ue4ss` 資料夾和 `docs` 資料夾。
 
 從 Steam 啟動遊戲，不要直接執行 .exe：沒有 Steam 時遊戲會以英文啟動且處於離線狀態。Mod 一運作就會說「SamSho Reader」；如果沒聽到，按 F8 會報出找到的螢幕閱讀器名稱。不會修改任何遊戲檔案。
 
-解除安裝時刪除 `dwmapi.dll` 和 `ue4ss` 資料夾即可。UE4SS 和與螢幕閱讀器對話的函式庫 PRISM 各有自己的授權，見 `THIRD-PARTY.md`。
+解除安裝時刪除 `dwmapi.dll`、`ue4ss` 資料夾和 `docs` 資料夾即可。UE4SS 和與螢幕閱讀器對話的函式庫 PRISM 各有自己的授權，見 `THIRD-PARTY.md`。
 
 ## 按鍵
 

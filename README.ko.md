@@ -31,11 +31,11 @@
 
 Steam PC판 SAMURAI SHODOWN, Windows x64, 실행 중인 스크린 리더(NVDA 또는 JAWS)가 필요합니다. Unreal 게임용 모드 로더 UE4SS는 이 게임에서 동작하는 버전이 zip에 들어 있습니다.
 
-zip의 내용물을 모두 `SamuraiShodown\Binaries\Win64`에 풉니다(Steam에서는 `steamapps\common\SamuraiShodown\SamuraiShodown\Binaries\Win64`). `dwmapi.dll`, `ue4ss` 폴더, 그리고 이 README 파일들입니다.
+zip의 내용물을 모두 `SamuraiShodown\Binaries\Win64`에 풉니다(Steam에서는 `steamapps\common\SamuraiShodown\SamuraiShodown\Binaries\Win64`). `dwmapi.dll`, `ue4ss` 폴더, 그리고 `docs` 폴더입니다.
 
 게임은 .exe가 아니라 Steam에서 실행하세요. Steam 없이는 영어로, 오프라인으로 시작됩니다. 모드가 동작하면 바로 "SamSho Reader"라고 말합니다. 들리지 않으면 F8이 찾은 스크린 리더의 이름을 말합니다. 게임 파일은 전혀 수정되지 않습니다.
 
-제거하려면 `dwmapi.dll`과 `ue4ss` 폴더를 삭제합니다. UE4SS와, 스크린 리더에 말을 전하는 라이브러리 PRISM은 각자의 라이선스로 배포됩니다. `THIRD-PARTY.md`를 보세요.
+제거하려면 `dwmapi.dll`과 `ue4ss` 폴더, `docs` 폴더를 삭제합니다. UE4SS와, 스크린 리더에 말을 전하는 라이브러리 PRISM은 각자의 라이선스로 배포됩니다. `THIRD-PARTY.md`를 보세요.
 
 ## 키
 
