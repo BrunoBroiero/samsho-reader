@@ -45,7 +45,7 @@ Fora de uma luta:
 |---|---|---|
 | F1 | Analógico direito esquerda ou direita | Diz tudo o que está retido (uma lista de comandos, uma tabela, um resultado) |
 | F2 / F3 | Analógico direito cima / baixo | Parte anterior / seguinte do que está retido |
-| F10 | Clique do analógico direito | Muda a notação dos comandos (Normal, Arcade, Arcade simplificada, FGC, FGC simplificada). A escolha fica salva |
+| F10 | Clique do analógico direito | Muda a notação dos comandos (Normal, Arcade, Arcade simplificado, FGC, FGC simplificado). A escolha fica salva |
 | F4 | Clique do analógico direito, quando nada está retido | Lê a legenda de botões da tela ("9 ou A Confirmar, 0 ou B Voltar") |
 
 Em uma luta:
@@ -84,33 +84,39 @@ O que é uma peça depende da tela:
 - **Dados do jogador**: as tabelas de recordes e rankings, uma linha por peça; ao chegar, o título e a primeira linha são ditos.
 - **Legenda dos botões**: sem nada guardado, o clique do analógico (ou F4) lê a legenda de botões da própria tela.
 
-## A lista de comandos e suas notações
+## As cinco formas de dizer um comando
 
-No jogo, um comando é uma fileira de desenhos: setas, botões, um "mais", condições. O mod os transforma em palavras e, como cada jogador chega a uma lista de comandos de um lugar diferente (o fliperama, os fóruns, ou nenhum dos dois), oferece cinco jeitos de dizê-los. Muda-se com F10 ou com o clique do analógico direito, e a escolha fica salva. O mesmo comando, quarto de círculo para frente e corte forte, em cada uma:
+No jogo, um comando é uma fila de desenhos: setas, botões, um mais. O mod transforma essa
+fila em palavras e, como cada jogador chega de um lugar diferente (o fliperama, os fóruns,
+ou nenhum deles), oferece cinco formas de ouvir a mesma coisa. F10, ou um clique do
+analógico direito, alterna entre elas, e a escolhida fica guardada para a próxima vez.
+
+O mesmo comando, um quarto de círculo para frente e corte forte, nas cinco:
 
 | Notação | Como soa |
 |---|---|
 | Normal | baixo, diagonal baixo frente, frente mais Corte forte |
 | Arcade | quarto de círculo para frente, Corte forte |
-| Arcade simplificada | quarto de círculo para frente, C |
+| Arcade simplificado | QCF, C |
 | FGC | 2 3 6, Corte forte |
-| FGC simplificada | 2 3 6, C |
+| FGC simplificado | 2 3 6, C |
 
-- **Normal** diz cada direção com sua palavra. A mais longa, e a que não supõe nada.
-- **Arcade** nomeia a figura: quarto de círculo, meio círculo, dragon punch e seus inversos. É como se dizem os comandos em voz alta.
-- **FGC** usa os números do teclado numérico, a notação da comunidade: 6 é frente, 2 baixo, 3 a diagonal baixo frente; sempre olhando para a direita.
-- As variantes **simplificadas** trocam os nomes dos botões pelas letras do gabinete: A corte leve, B médio, C forte, D chute.
+- **Normal** nomeia cada seta e não pressupõe nada. É a mais longa de ouvir e a primeira a
+  usar: uma diagonal se chama diagonal, então uma entrada nunca é confundida com duas.
+- **Arcade** nomeia a forma que a mão desenha em vez das setas por onde ela passa: quarto
+  de círculo, meio círculo, dragon punch e seus inversos. É como os jogadores dizem um
+  comando em voz alta.
+- **FGC** usa os números do teclado numérico, os que a comunidade escreve: 2 é baixo, 6 é
+  frente e 3 a diagonal entre os dois. Frente é para onde o seu lutador olha, então os
+  números não mudam quando você troca de lado.
+- **Simplificado** não acrescenta nada próprio, encurta as duas acima: a forma passa a ser
+  o que um jogador escreve (QCF, HCB, DP) e os botões passam a ser as letras do gabinete,
+  A, B e C os cortes fraco, médio e forte, e D o chute. É a mais rápida de ouvir, quando a
+  abreviação já é sua.
 
-Como a leitura foi pensada, porque um desenho diz com a forma coisas que as palavras precisam dizer em voz alta:
-
-- Uma diagonal é uma entrada só, por isso se chama "diagonal": "baixo, diagonal baixo frente, frente". Dito como "baixo, baixo frente, frente" não dá para saber se são duas entradas ou uma.
-- Dois botões desenhados colados se apertam juntos, por isso vão com "mais" em todas as notações.
-- Uma condição que o jogo desenha em volta do nome do golpe ("durante ~") é dita uma vez, não em duas metades.
-- Uma condição como "repetidamente" é dita depois dos botões a que se refere: "frente mais Corte leve, repetidamente" - como se fala, não como se desenha.
-- Os nomes dos botões e das condições são as palavras do jogo, tiradas da legenda da sua própria lista de comandos; direções, figuras, "mais" e "ou" são do mod, nos onze idiomas.
-- "Ou" tem várias formas no jogo (dois botões alternativos, dois comandos, uma lista); todas são ditas com a mesma palavra.
-
-A lista é percorrida com o analógico direito (cima e baixo, golpe por golpe; esquerda ou direita, inteira) ou com F2, F3 e F1. Ao entrar, diz o lutador e a categoria ("SHIKI, GOLPES ESPECIAIS") e depois cada golpe como "nome, condição se houver: comando", por exemplo "Elysium Halo: frente, baixo, diagonal baixo frente mais Corte leve ou Corte médio ou Corte forte".
+Dois botões desenhados juntos são pressionados ao mesmo tempo, e vão unidos por um mais em
+todas as notações. Uma sequência de setas que nenhuma forma explica é lida seta por seta:
+mais longa, mas nunca errada.
 
 ## Relatar um problema
 

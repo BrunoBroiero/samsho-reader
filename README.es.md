@@ -84,33 +84,40 @@ Qué es una pieza depende de la pantalla:
 - **Datos del jugador**: las tablas de registros y rankings, una fila por pieza; al llegar se dicen el título y la primera fila.
 - **Leyenda de botones**: sin nada guardado, el clic del stick (o F4) lee la leyenda de botones de la propia pantalla.
 
-## La lista de comandos y sus notaciones
+## Las cinco formas de decir un comando
 
-En el juego, un comando es una fila de dibujos: flechas, botones, un "más", condiciones. El mod los pasa a palabras, y como cada jugador viene de un lugar distinto (la sala de arcade, los foros, o ninguno), ofrece cinco formas de decirlos. Se cambia con F10 o el clic del stick derecho, y la elección queda guardada. El mismo comando, cuarto de círculo adelante y corte fuerte, en cada una:
+En el juego un comando es una fila de dibujos: flechas, botones, un más. El mod convierte
+esa fila en palabras, y como cada jugador llega desde un lugar distinto (el salón de
+arcade, los foros, o ninguno), ofrece cinco formas de escuchar lo mismo. Se cambia con F10
+o con un clic del stick derecho, y la que elijas queda guardada para la próxima.
+
+Un mismo comando, un cuarto de círculo adelante y corte fuerte, en las cinco:
 
 | Notación | Cómo suena |
 |---|---|
 | Normal | abajo, diagonal abajo adelante, adelante más Corte H |
 | Arcade | cuarto de círculo adelante, Corte H |
-| Arcade simplificado | cuarto de círculo adelante, C |
+| Arcade simplificado | QCF, C |
 | FGC | 2 3 6, Corte H |
 | FGC simplificado | 2 3 6, C |
 
-- **Normal** dice cada dirección con su palabra. Es la más larga y la que no supone nada.
-- **Arcade** nombra la figura: cuarto de círculo, medio círculo, dragon punch, y sus inversos. Es como se dicen los comandos de viva voz.
-- **FGC** usa los números del teclado numérico, la notación de la comunidad: 6 es adelante, 2 abajo, 3 la diagonal de abajo adelante; siempre mirando a la derecha.
-- Las variantes **simplificadas** cambian los nombres de los botones por las letras del gabinete: A corte ligero, B medio, C fuerte, D patada.
+- **Normal** nombra cada flecha y no da nada por sabido. Es la más larga de escuchar y la
+  primera que conviene usar: a una diagonal la llama diagonal, así que nunca se confunde
+  una entrada con dos.
+- **Arcade** nombra la figura que dibuja la mano en lugar de las flechas por las que pasa:
+  cuarto de círculo, medio círculo, dragon punch y sus inversos. Es como los jugadores se
+  dicen un comando en voz alta.
+- **FGC** usa los números del teclado numérico, los que escribe la comunidad: 2 es abajo,
+  6 es adelante y 3 la diagonal entre los dos. Adelante es hacia donde mira tu luchador,
+  así que los números no cambian al cambiar de lado.
+- **Simplificado** no agrega nada propio, acorta las dos anteriores: la figura pasa a ser
+  lo que un jugador escribe (QCF, HCB, DP) y los botones pasan a ser las letras del
+  gabinete, A, B y C los cortes ligero, medio y fuerte, y D la patada. Es la más rápida de
+  escuchar, una vez que la abreviatura ya es tuya.
 
-Cómo se pensó la lectura, porque un dibujo dice cosas con su forma que las palabras tienen que decir en voz alta:
-
-- Una diagonal es un solo movimiento, así que se llama "diagonal": "abajo, diagonal abajo adelante, adelante". Dicho como "abajo, abajo adelante, adelante" no se sabe si son dos entradas o una.
-- Dos botones dibujados pegados se pulsan juntos, así que van con "más" en todas las notaciones.
-- Una condición que el juego dibuja alrededor del nombre del movimiento ("durante ~") se dice una vez, no en dos mitades.
-- Una condición como "repetidamente" se dice después de los botones a los que afecta: "adelante más Corte L, repetidamente", que es como se dice, no como se dibuja.
-- Los nombres de los botones y de las condiciones son las palabras del juego, sacadas de la leyenda de su propia lista de comandos; las direcciones, las figuras, "más" y "o" son del mod, en los once idiomas.
-- "O" tiene varias formas en el juego (dos botones alternativos, dos comandos, una lista); todas se dicen con la misma palabra.
-
-La lista se recorre con el stick derecho (arriba y abajo, movimiento por movimiento; izquierda o derecha, entera) o con F2, F3 y F1. Al entrar se dice el peleador y la categoría ("SHIKI, MOVIMIENTOS ESPECIALES") y después cada movimiento como "nombre, condición si tiene: comando", por ejemplo "Elysium Halo: adelante, abajo, diagonal abajo adelante más Corte L o Corte M o Corte H".
+Dos botones dibujados pegados se pulsan juntos, y van unidos por un más en todas las
+notaciones. Una serie de flechas que no corresponde a ninguna figura se lee flecha por
+flecha: más larga, pero nunca equivocada.
 
 ## Informar un problema
 

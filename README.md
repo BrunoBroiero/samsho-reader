@@ -84,33 +84,40 @@ What a piece is depends on the screen:
 - **Player data**: the tables of records and rankings, one row per piece; on arrival the title and the first row are said.
 - **Button legend**: with nothing kept, the stick click (or F4) reads the screen's own legend of buttons.
 
-## The command list and its notations
+## The five ways a command is said
 
-In the game a command is a row of pictures: arrows, buttons, a "plus", conditions. The mod turns them into words, and since players come to a command list from different places (the arcade, the forums, or neither), it offers five ways of saying them. F10 or the right stick's click changes it, and the choice is saved. The same command, quarter circle forward and heavy slash, in each:
+A command in the game is a row of pictures: arrows, buttons, a plus. The mod turns that
+row into words, and because players arrive from different places (the arcade, the forums,
+or neither) it offers five ways of hearing the same thing. F10, or a click of the right
+stick, moves between them, and the one you pick is kept for next time.
+
+One command, a quarter circle forward and heavy slash, in all five:
 
 | Notation | How it sounds |
 |---|---|
 | Normal | down, diagonal down forward, forward plus Heavy Slash |
 | Arcade | quarter circle forward, Heavy Slash |
-| Arcade simplified | quarter circle forward, C |
+| Arcade simplified | QCF, C |
 | FGC | 2 3 6, Heavy Slash |
 | FGC simplified | 2 3 6, C |
 
-- **Normal** says every direction with its word. The longest, and the one that assumes nothing.
-- **Arcade** names the shape: quarter circle, half circle, dragon punch and their reverses. The way commands are said out loud.
-- **FGC** uses the numpad digits, the community's notation: 6 is forward, 2 down, 3 the down-forward diagonal; always facing right.
-- The **simplified** variants replace the buttons' names with the cabinet's letters: A light slash, B medium, C heavy, D kick.
+- **Normal** names every arrow and takes nothing for granted. The longest to hear, and the
+  one to start with: a diagonal is called a diagonal, so one input is never mistaken for
+  two.
+- **Arcade** names the shape your hand draws instead of the arrows it passes through:
+  quarter circle, half circle, dragon punch and their reverses. It is how players say a
+  command out loud to each other.
+- **FGC** uses the numpad digits the community writes in: 2 is down, 6 is forward, 3 the
+  diagonal between them. Forward is wherever your fighter faces, so the digits stay the
+  same after you change sides.
+- **Simplified** adds nothing of its own, it shortens the two above: the shape becomes
+  what a player writes down (QCF, HCB, DP) and the buttons become the cabinet's letters,
+  A, B and C the light, medium and heavy slash, D the kick. The quickest to hear, once the
+  shorthand is yours.
 
-How the reading was designed, because a picture says things with its shape that words have to say out loud:
-
-- A diagonal is one input, so it is called "diagonal": "down, diagonal down forward, forward". Said as "down, down forward, forward" nobody can tell two inputs from one.
-- Two buttons drawn touching are pressed together, so they are joined with "plus" in every notation.
-- A condition the game draws around the move's name ("during ~") is said once, not as two halves.
-- A condition like "repeatedly" is said after the buttons it applies to: "forward plus Light Slash, repeatedly" - how it is said, not how it is drawn.
-- The buttons' and conditions' names are the game's words, taken from the legend of its own command list; directions, shapes, "plus" and "or" are the mod's, in the eleven languages.
-- "Or" comes several ways in the game (two alternative buttons, two commands, a list); all are said with the same word.
-
-The list is walked with the right stick (up and down, move by move; left or right, whole) or with F2, F3 and F1. On entering it says the fighter and the category ("SHIKI, SPECIAL MOVES"), then each move as "name, condition if any: command", for example "Elysium Halo: forward, down, diagonal down forward plus Light Slash or Medium Slash or Heavy Slash".
+Two buttons drawn touching are pressed together, and are joined by a plus in every
+notation. A run of arrows that no shape accounts for is read arrow by arrow: longer, but
+never wrong.
 
 ## Reporting a problem
 

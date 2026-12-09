@@ -84,33 +84,40 @@ Was ein Stück ist, hängt vom Bildschirm ab:
 - **Spielerdaten**: die Tabellen mit Rekorden und Ranglisten, eine Zeile pro Stück; beim Ankommen werden Titel und erste Zeile gesagt.
 - **Tastenlegende**: ist nichts behalten, liest der Stick-Klick (oder F4) die Tastenlegende des Bildschirms selbst.
 
-## Die Befehlsliste und ihre Notationen
+## Die fünf Arten, ein Kommando zu sagen
 
-Im Spiel ist ein Befehl eine Reihe von Bildern: Pfeile, Tasten, ein „Plus“, Bedingungen. Der Mod macht Wörter daraus, und weil Spieler aus verschiedenen Richtungen zu einer Befehlsliste kommen (Spielhalle, Foren oder keins von beiden), bietet er fünf Arten, sie zu sagen. F10 oder der Klick des rechten Sticks wechselt sie, und die Wahl wird gespeichert. Derselbe Befehl, Viertelkreis vorwärts und schwerer Hieb, in jeder:
+Ein Kommando ist im Spiel eine Reihe von Bildern: Pfeile, Tasten, ein Plus. Die Mod macht
+daraus Worte, und weil Spieler von verschiedenen Orten kommen (der Spielhalle, den Foren,
+oder keinem davon), bietet sie fünf Arten, dasselbe zu hören. F10 oder ein Klick auf den
+rechten Stick wechselt zwischen ihnen, und die gewählte bleibt für das nächste Mal.
+
+Ein Kommando, Viertelkreis vorwärts und schwerer Hieb, in allen fünf:
 
 | Notation | So klingt es |
 |---|---|
 | Normal | unten, diagonal unten vorwärts, vorwärts plus Schwerer Hieb |
 | Arcade | Viertelkreis vorwärts, Schwerer Hieb |
-| Arcade vereinfacht | Viertelkreis vorwärts, C |
+| Arcade vereinfacht | QCF, C |
 | FGC | 2 3 6, Schwerer Hieb |
 | FGC vereinfacht | 2 3 6, C |
 
-- **Normal** sagt jede Richtung mit ihrem Wort. Die längste, und die, die nichts voraussetzt.
-- **Arcade** benennt die Figur: Viertelkreis, Halbkreis, Dragon Punch und ihre Umkehrungen. So sagt man Befehle laut.
-- **FGC** nutzt die Ziffern des Nummernblocks, die Notation der Community: 6 ist vorwärts, 2 unten, 3 die Diagonale unten vorwärts; immer nach rechts blickend.
-- Die **vereinfachten** Varianten ersetzen die Tastennamen durch die Buchstaben des Automaten: A leichter Hieb, B mittlerer, C schwerer, D Tritt.
+- **Normal** benennt jeden Pfeil und setzt nichts voraus. Am längsten zu hören und die
+  Notation für den Anfang: eine Diagonale heißt Diagonale, so wird eine Eingabe nie für
+  zwei gehalten.
+- **Arcade** benennt die Form, die die Hand zeichnet, statt der Pfeile, die sie berührt:
+  Viertelkreis, Halbkreis, Dragon Punch und ihre Umkehrungen. So sagen Spieler einander
+  ein Kommando laut.
+- **FGC** nutzt die Ziffern des Nummernblocks, die die Community schreibt: 2 ist unten, 6
+  ist vorwärts, 3 die Diagonale dazwischen. Vorwärts ist dorthin, wohin dein Kämpfer
+  schaut, die Ziffern bleiben also nach einem Seitenwechsel gleich.
+- **Vereinfacht** fügt nichts Eigenes hinzu, es kürzt die beiden darüber: die Form wird
+  das, was ein Spieler schreibt (QCF, HCB, DP), und die Tasten werden die Buchstaben des
+  Automaten, A, B und C der leichte, mittlere und schwere Hieb, D der Kick. Am schnellsten
+  zu hören, sobald die Kurzform die eigene ist.
 
-Wie das Vorlesen gedacht ist, denn ein Bild sagt mit seiner Form Dinge, die Wörter laut sagen müssen:
-
-- Eine Diagonale ist eine einzige Eingabe, darum heißt sie „diagonal“: „unten, diagonal unten vorwärts, vorwärts“. Als „unten, unten vorwärts, vorwärts“ gesagt, weiß niemand, ob es eine Eingabe ist oder zwei.
-- Zwei aneinander gezeichnete Tasten werden zusammen gedrückt, darum verbindet sie in jeder Notation ein „plus“.
-- Eine Bedingung, die das Spiel um den Namen des Zugs zeichnet („während ~“), wird einmal gesagt, nicht in zwei Hälften.
-- Eine Bedingung wie „wiederholt“ wird nach den Tasten gesagt, für die sie gilt: „vorwärts plus Leichter Hieb, wiederholt“ – so, wie man es sagt, nicht wie es gezeichnet ist.
-- Die Namen der Tasten und Bedingungen sind die Wörter des Spiels aus der Legende seiner eigenen Befehlsliste; Richtungen, Figuren, „plus“ und „oder“ sind die des Mods, in den elf Sprachen.
-- „Oder“ kommt im Spiel in mehreren Formen vor (zwei Tasten zur Wahl, zwei Befehle, eine Liste); alle werden mit demselben Wort gesagt.
-
-Die Liste wird mit dem rechten Stick durchgegangen (hoch und runter Zug für Zug, links oder rechts ganz) oder mit F2, F3 und F1. Beim Betreten sagt der Mod Kämpfer und Kategorie („SHIKI, SPEZIALZÜGE“), dann jeden Zug als „Name, Bedingung falls vorhanden: Befehl“, zum Beispiel „Elysium Halo: vorwärts, unten, diagonal unten vorwärts plus Leichter Hieb oder Mittlerer Hieb oder Schwerer Hieb“.
+Zwei Tasten, die sich berühren, werden zusammen gedrückt und in jeder Notation mit einem
+Plus verbunden. Eine Folge von Pfeilen, zu der keine Form passt, wird Pfeil für Pfeil
+gelesen: länger, aber niemals falsch.
 
 ## Ein Problem melden
 

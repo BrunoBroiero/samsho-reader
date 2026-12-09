@@ -45,7 +45,7 @@ Fuori da un incontro:
 |---|---|---|
 | F1 | Stick destro sinistra o destra | Dice tutto ciò che è trattenuto (una lista di comandi, una tabella, un risultato) |
 | F2 / F3 | Stick destro su / giù | Elemento precedente / successivo di ciò che è trattenuto |
-| F10 | Clic dello stick destro | Cambia la notazione dei comandi (Normale, Arcade, Arcade semplificata, FGC, FGC semplificata). La scelta viene salvata |
+| F10 | Clic dello stick destro | Cambia la notazione dei comandi (Normal, Arcade, Arcade semplificato, FGC, FGC semplificato). La scelta viene salvata |
 | F4 | Clic dello stick destro, quando non c'è nulla trattenuto | Legge la legenda dei pulsanti della schermata ("9 o A Conferma, 0 o B Indietro") |
 
 In un incontro:
@@ -84,33 +84,40 @@ Cosa sia un pezzo dipende dalla schermata:
 - **Dati giocatore**: le tabelle di record e classifiche, una riga per pezzo; all'arrivo si dicono il titolo e la prima riga.
 - **Legenda dei pulsanti**: senza nulla di conservato, il clic della levetta (o F4) legge la legenda dei pulsanti della schermata stessa.
 
-## La lista dei comandi e le sue notazioni
+## I cinque modi di dire un comando
 
-Nel gioco un comando è una fila di disegni: frecce, pulsanti, un "più", condizioni. Il mod li trasforma in parole e, poiché ogni giocatore arriva a una lista di comandi da un posto diverso (la sala giochi, i forum, o nessuno dei due), offre cinque modi di dirli. Si cambia con F10 o con il clic dello stick destro, e la scelta viene salvata. Lo stesso comando, quarto di cerchio avanti e taglio forte, in ognuna:
+Nel gioco un comando è una fila di immagini: frecce, tasti, un più. La mod la trasforma in
+parole e, poiché i giocatori arrivano da posti diversi (la sala giochi, i forum, o nessuno
+dei due), offre cinque modi di sentire la stessa cosa. F10, o un clic dello stick destro,
+passa da uno all'altro, e quello scelto resta per la volta successiva.
+
+Lo stesso comando, un quarto di cerchio avanti e taglio forte, in tutti e cinque:
 
 | Notazione | Come suona |
 |---|---|
-| Normale | giù, diagonale giù avanti, avanti più Taglio forte |
+| Normal | giù, diagonale giù avanti, avanti più Taglio forte |
 | Arcade | quarto di cerchio avanti, Taglio forte |
-| Arcade semplificata | quarto di cerchio avanti, C |
+| Arcade semplificato | QCF, C |
 | FGC | 2 3 6, Taglio forte |
-| FGC semplificata | 2 3 6, C |
+| FGC semplificato | 2 3 6, C |
 
-- **Normale** dice ogni direzione con la sua parola. La più lunga, e quella che non dà nulla per scontato.
-- **Arcade** nomina la figura: quarto di cerchio, mezzo cerchio, dragon punch e i loro inversi. È come si dicono i comandi a voce.
-- **FGC** usa i numeri del tastierino numerico, la notazione della community: 6 è avanti, 2 giù, 3 la diagonale giù avanti; sempre rivolti a destra.
-- Le varianti **semplificate** sostituiscono i nomi dei pulsanti con le lettere del cabinato: A taglio leggero, B medio, C forte, D calcio.
+- **Normal** nomina ogni freccia e non dà nulla per scontato. Il più lungo da sentire e
+  quello da cui partire: una diagonale si chiama diagonale, così un input non viene mai
+  preso per due.
+- **Arcade** nomina la forma che disegna la mano invece delle frecce che attraversa:
+  quarto di cerchio, mezzo cerchio, dragon punch e i loro inversi. È come i giocatori si
+  dicono un comando a voce.
+- **FGC** usa le cifre del tastierino numerico, quelle che scrive la comunità: 2 è giù, 6
+  è avanti, 3 la diagonale tra le due. Avanti è dove guarda il tuo lottatore, quindi le
+  cifre non cambiano quando cambi lato.
+- **Semplificato** non aggiunge nulla di suo, accorcia i due di sopra: la forma diventa
+  quello che un giocatore scrive (QCF, HCB, DP) e i tasti diventano le lettere del
+  cabinato, A, B e C i tagli leggero, medio e forte, e D il calcio. Il più rapido da
+  sentire, una volta che l'abbreviazione è tua.
 
-Come è stata pensata la lettura, perché un disegno dice con la forma cose che le parole devono dire ad alta voce:
-
-- Una diagonale è un solo input, quindi si chiama "diagonale": "giù, diagonale giù avanti, avanti". Detto "giù, giù avanti, avanti" non si capisce se sono due input o uno.
-- Due pulsanti disegnati attaccati si premono insieme, quindi sono uniti da "più" in tutte le notazioni.
-- Una condizione che il gioco disegna attorno al nome della mossa ("durante ~") si dice una volta sola, non in due metà.
-- Una condizione come "ripetutamente" si dice dopo i pulsanti a cui si riferisce: "avanti più Taglio leggero, ripetutamente" - come si dice, non come è disegnato.
-- I nomi dei pulsanti e delle condizioni sono le parole del gioco, prese dalla legenda della sua stessa lista dei comandi; direzioni, figure, "più" e "o" sono del mod, nelle undici lingue.
-- "O" ha diverse forme nel gioco (due pulsanti alternativi, due comandi, un elenco); tutte si dicono con la stessa parola.
-
-La lista si scorre con lo stick destro (su e giù, mossa per mossa; sinistra o destra, tutta) o con F2, F3 e F1. Entrando dice il lottatore e la categoria ("SHIKI, MOSSE SPECIALI"), poi ogni mossa come "nome, condizione se c'è: comando", per esempio "Elysium Halo: avanti, giù, diagonale giù avanti più Taglio leggero o Taglio medio o Taglio forte".
+Due tasti disegnati attaccati si premono insieme, e sono uniti da un più in ogni
+notazione. Una serie di frecce che nessuna forma spiega viene letta freccia per freccia:
+più lunga, ma mai sbagliata.
 
 ## Segnalare un problema
 

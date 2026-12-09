@@ -45,7 +45,7 @@ Hors d'un combat :
 |---|---|---|
 | F1 | Stick droit gauche ou droite | Dit tout ce qui est retenu (une liste de commandes, un tableau, un résultat) |
 | F2 / F3 | Stick droit haut / bas | Élément précédent / suivant de ce qui est retenu |
-| F10 | Clic du stick droit | Change la notation des commandes (Normale, Arcade, Arcade simplifiée, FGC, FGC simplifiée). Le choix est enregistré |
+| F10 | Clic du stick droit | Change la notation des commandes (Normal, Arcade, Arcade simplifié, FGC, FGC simplifié). Le choix est enregistré |
 | F4 | Clic du stick droit, quand rien n'est retenu | Lit la légende des boutons de l'écran (« 9 ou A Confirmer, 0 ou B Retour ») |
 
 Dans un combat :
@@ -84,33 +84,41 @@ Ce qu'est un élément dépend de l'écran :
 - **Données du joueur** : les tableaux de records et de classements, une ligne par élément ; à l'arrivée, le titre et la première ligne sont dits.
 - **Légende des boutons** : sans rien de gardé, le clic du stick (ou F4) lit la légende des boutons de l'écran lui-même.
 
-## La liste des commandes et ses notations
+## Les cinq façons de dire une commande
 
-Dans le jeu, une commande est une rangée d'images : flèches, boutons, un « plus », des conditions. Le mod les transforme en mots et, comme chaque joueur arrive à une liste de commandes d'un endroit différent (la salle d'arcade, les forums, ou aucun des deux), il propose cinq façons de les dire. F10 ou le clic du stick droit en change, et le choix est enregistré. La même commande, quart de cercle avant et coupe forte, dans chacune :
+Dans le jeu, une commande est une rangée d'images : des flèches, des boutons, un plus. Le
+mod en fait des mots, et comme les joueurs arrivent d'endroits différents (la salle
+d'arcade, les forums, ou ni l'un ni l'autre), il propose cinq façons d'entendre la même
+chose. F10, ou un clic du stick droit, passe de l'une à l'autre, et celle choisie est
+gardée pour la prochaine fois.
+
+Une même commande, un quart de cercle avant et coupe forte, dans les cinq :
 
 | Notation | Ce qu'on entend |
 |---|---|
-| Normale | bas, diagonale bas avant, avant plus Coupe forte |
+| Normal | bas, diagonale bas avant, avant plus Coupe forte |
 | Arcade | quart de cercle avant, Coupe forte |
-| Arcade simplifiée | quart de cercle avant, C |
+| Arcade simplifié | QCF, C |
 | FGC | 2 3 6, Coupe forte |
-| FGC simplifiée | 2 3 6, C |
+| FGC simplifié | 2 3 6, C |
 
-- **Normale** dit chaque direction avec son mot. La plus longue, et celle qui ne suppose rien.
-- **Arcade** nomme la figure : quart de cercle, demi-cercle, dragon punch et leurs inverses. C'est ainsi qu'on dit les commandes à voix haute.
-- **FGC** utilise les chiffres du pavé numérique, la notation de la communauté : 6 est avant, 2 bas, 3 la diagonale bas avant ; toujours face à droite.
-- Les variantes **simplifiées** remplacent les noms des boutons par les lettres de la borne : A coupe légère, B moyenne, C forte, D coup de pied.
+- **Normal** nomme chaque flèche et ne présume rien. La plus longue à entendre, et celle
+  par laquelle commencer : une diagonale s'appelle une diagonale, une entrée n'est donc
+  jamais prise pour deux.
+- **Arcade** nomme la forme que dessine la main plutôt que les flèches qu'elle traverse :
+  quart de cercle, demi-cercle, dragon punch et leurs inverses. C'est ainsi que les
+  joueurs se disent une commande à voix haute.
+- **FGC** utilise les chiffres du pavé numérique, ceux que la communauté écrit : 2 c'est
+  bas, 6 c'est avant, 3 la diagonale entre les deux. Avant, c'est là où regarde ton
+  combattant, les chiffres ne changent donc pas quand tu changes de côté.
+- **Simplifié** n'ajoute rien, il raccourcit les deux précédentes : la forme devient ce
+  qu'un joueur écrit (QCF, HCB, DP) et les boutons deviennent les lettres de la borne, A,
+  B et C les coupes rapide, moyenne et forte, et D le coup de pied. La plus rapide à
+  entendre, une fois l'abréviation acquise.
 
-Comment la lecture a été pensée, car une image dit par sa forme des choses que les mots doivent dire à voix haute :
-
-- Une diagonale est une seule entrée, donc elle s'appelle « diagonale » : « bas, diagonale bas avant, avant ». Dit « bas, bas avant, avant », on ne distingue plus une entrée de deux.
-- Deux boutons dessinés collés se pressent ensemble, donc ils sont reliés par « plus » dans toutes les notations.
-- Une condition que le jeu dessine autour du nom du coup (« pendant ~ ») est dite une fois, pas en deux moitiés.
-- Une condition comme « répétez » est dite après les boutons concernés : « avant plus Coupe légère, répétez » — comme on le dit, pas comme c'est dessiné.
-- Les noms des boutons et des conditions sont les mots du jeu, pris dans la légende de sa propre liste de commandes ; les directions, les figures, « plus » et « ou » sont ceux du mod, dans les onze langues.
-- « Ou » prend plusieurs formes dans le jeu (deux boutons au choix, deux commandes, une liste) ; toutes sont dites avec le même mot.
-
-La liste se parcourt avec le stick droit (haut et bas, coup par coup ; gauche ou droite, en entier) ou avec F2, F3 et F1. À l'entrée, le mod dit le combattant et la catégorie (« SHIKI, COUPS SPÉCIAUX »), puis chaque coup comme « nom, condition s'il y en a : commande », par exemple « Elysium Halo : avant, bas, diagonale bas avant plus Coupe légère ou Coupe moyenne ou Coupe forte ».
+Deux boutons dessinés collés se pressent ensemble, et sont joints par un plus dans toutes
+les notations. Une suite de flèches qu'aucune forme n'explique est lue flèche par flèche :
+plus long, mais jamais faux.
 
 ## Signaler un problème
 
