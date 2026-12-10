@@ -12,6 +12,7 @@ Von Bruno Broiero, mit Hilfe von Claude.
 - Hauptmenü und alle Untermenüs, mit der Beschreibung jedes Eintrags.
 - Optionen: Spiel, Anzeige, Ton (Lautstärken in %), Sprache und Untertitel, Tastenbelegung (jede Aktion mit ihrer Taste oder ihrem Button).
 - Charakterauswahl mit Zufall, Kostümen und Farben; Stage-Auswahl; Seitenzuweisung im Versus.
+- Beschreibungen: Steht der Cursor auf einem Kämpfer oder einer Stage, sagt F1 oder der rechte Stick zur Seite, wie er oder sie aussieht.
 - Story: Untertitel und Dialoge, Freischaltungen, Epilog und Abspann.
 - Tutorial: Anweisung, Aufgabe und Abschlussmeldung, mit den Tasten als Wörtern.
 - Befehlsliste: jeder Zug mit seinem Befehl in der gewählten Notation; mit Stick oder F2 / F3 durchgehbar.

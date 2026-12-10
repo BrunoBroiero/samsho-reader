@@ -12,6 +12,7 @@ Di Bruno Broiero, con l'aiuto di Claude.
 - Il menu principale e tutti i sottomenu, con la descrizione di ogni voce.
 - Opzioni: gioco, schermo, audio (volumi in %), lingua e sottotitoli, configurazione dei pulsanti (ogni azione con il suo tasto o pulsante).
 - Selezione del personaggio, compresi casuale, costumi e colori; selezione dello stage; assegnazione dei lati in Versus.
+- Descrizioni: con il cursore su un personaggio o su uno scenario, F1 o la levetta destra di lato dicono che aspetto ha.
 - Storia: sottotitoli e dialoghi, sblocchi, epilogo e titoli di coda.
 - Tutorial: istruzione, compito e messaggio finale, con i tasti in parole.
 - Lista dei comandi: ogni mossa con il suo comando nella notazione scelta; scorsa con lo stick o F2 / F3.

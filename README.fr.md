@@ -12,6 +12,7 @@ Par Bruno Broiero, avec l'aide de Claude.
 - Le menu principal et tous les sous-menus, avec la description de chaque entrée.
 - Options : jeu, affichage, son (volumes en %), langue et sous-titres, configuration des boutons (chaque action avec sa touche ou son bouton).
 - Sélection du personnage, y compris aléatoire, costumes et couleurs ; sélection du stage ; attribution des côtés en Versus.
+- Descriptions : avec le curseur sur un combattant ou un stage, F1 ou le stick droit sur le côté dit à quoi il ressemble.
 - Histoire : sous-titres et dialogues, déblocages, épilogue et générique.
 - Tutoriel : consigne, tâche et message final, avec les touches en mots.
 - Liste des commandes : chaque coup avec sa commande dans la notation choisie ; parcourue avec le stick ou F2 / F3.

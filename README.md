@@ -12,6 +12,7 @@ By Bruno Broiero, with help from Claude.
 - The main menu and every submenu, with each entry's description.
 - Options: game, display, sound (volumes in %), language and subtitles, button config (each action with its key or button).
 - Character select, including random, costumes and colours; stage select; side assignment in Versus.
+- Descriptions: with the cursor on a fighter or a stage, F1 or the right stick to either side says what it looks like.
 - Story: subtitles and dialogue, unlocks, epilogue and credits.
 - Tutorial: instruction, task and closing message, with the keys as words.
 - Command list: every move with its command in the notation you choose; walked with the stick or F2 / F3.

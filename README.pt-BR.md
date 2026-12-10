@@ -12,6 +12,7 @@ Por Bruno Broiero, com ajuda do Claude.
 - Menu principal e todos os submenus, com a descrição de cada entrada.
 - Opções: jogo, tela, som (volumes em %), idioma e legendas, configuração de botões (cada ação com sua tecla ou botão).
 - Seleção de personagem, incluindo aleatório, trajes e cores; cenários; atribuição de lados no Versus.
+- Descrições: com o cursor sobre um personagem ou um cenário, F1 ou o analógico direito para o lado dizem como ele é.
 - História: legendas e diálogos, desbloqueios, epílogo e créditos.
 - Tutorial: instrução, tarefa e mensagem final, com as teclas em palavras.
 - Lista de comandos: cada golpe com seu comando na notação escolhida; percorrida com o analógico ou F2 / F3.
