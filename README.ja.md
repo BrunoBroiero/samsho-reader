@@ -32,6 +32,8 @@
 
 Steam版 SAMURAI SHODOWN（PC）、Windows x64、起動中のスクリーンリーダー（NVDA または JAWS）が必要です。Unreal製ゲーム用MODローダーの UE4SS は、このゲームで動く版が zip に同梱されています。
 
+**公式版のみサポートします。** このMODはゲームの現在の公式バージョン向けに作られています。クラック版、改変版、古いバージョンでは正しく動作しないことがあり、そこでしか起きない問題は修正しません。
+
 zip の中身をすべて `SamuraiShodown\Binaries\Win64` に展開します（Steamでは `steamapps\common\SamuraiShodown\SamuraiShodown\Binaries\Win64`）。`dwmapi.dll`、`ue4ss` フォルダー、そして `docs` フォルダーです。
 
 ゲームは .exe からではなく Steam から起動してください。Steam なしでは英語・オフラインで始まります。動き出すとすぐ MOD が「SamSho Reader」と言います。聞こえない場合は F8 が見つけたスクリーンリーダーの名前を言います。ゲームのファイルは一切変更されません。

@@ -32,6 +32,8 @@ Nicht gelesen wird:
 
 Du brauchst die Steam-PC-Version von SAMURAI SHODOWN, Windows x64 und einen laufenden Screenreader (NVDA oder JAWS). UE4SS, der Mod-Loader für Unreal-Spiele, liegt dem Zip bei, in der Version, die mit diesem Spiel funktioniert.
 
+**Nur offizielle Kopien werden unterstützt.** Der Mod ist für die aktuelle offizielle Version des Spiels gemacht. Mit einer gecrackten, veränderten oder veralteten Kopie kann er fehlerhaft arbeiten, und Probleme, die nur dort auftreten, werden nicht behoben.
+
 Entpacke den gesamten Inhalt des Zips nach `SamuraiShodown\Binaries\Win64` (bei Steam: `steamapps\common\SamuraiShodown\SamuraiShodown\Binaries\Win64`): `dwmapi.dll`, den Ordner `ue4ss` und den Ordner `docs`.
 
 Starte das Spiel über Steam, nicht über die .exe: ohne Steam startet es auf Englisch und offline. Der Mod sagt „SamSho Reader“, sobald er läuft; hörst du es nicht, nennt F8 den gefundenen Screenreader. Keine Spieldatei wird verändert.
